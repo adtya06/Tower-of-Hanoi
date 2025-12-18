@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>
+        TOWER OF HANOI
+    </h1>
+
+    <div id="menu">
+        <div id="diskSelector">
+        Number of Discs
+        <select name="nDiscs" id="nDiscs">
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5</option>
+            <option value="6">6</option>
+        </select>
+    </div>
+
+    <div id="moveCounter">
+        Number of moves: 
+        <div id="moves">
+        </div>
+    </div>
+
+    <div id="timeCounter">
+        Time: 
+        <div id="time">
+        </div>
+    </div>
+    </div>
+
+    <div id="towers">
+        <div class="tower" id="tower_1">
+            <div class="slotsContainer">
+                <div class="slot" id="c1s1"></div>
+                <div class="slot" id="c1s2"></div>
+                <div class="slot" id="c1s3"></div>
+                <div class="slot" id="c1s4"></div>
+                <div class="slot" id="c1s5"></div>
+                <div class="slot" id="c1s6"></div>
+            </div>
+        </div>
+
+        <div class="tower" id="tower_2">
+            <div class="slotsContainer">
+                <div class="slot" id="c2s1"></div>
+                <div class="slot" id="c2s2"></div>
+                <div class="slot" id="c2s3"></div>
+                <div class="slot" id="c2s4"></div>
+                <div class="slot" id="c2s5"></div>
+                <div class="slot" id="c2s6"></div>
+            </div>
+        </div>
+
+        <div class="tower" id="tower_3">
+            <div class="slotsContainer">
+                <div class="slot" id="c3s1"></div>
+                <div class="slot" id="c3s2"></div>
+                <div class="slot" id="c3s3"></div>
+                <div class="slot" id="c3s4"></div>
+                <div class="slot" id="c3s5"></div>
+                <div class="slot" id="c3s6"></div>
+            </div>
+        </div>
+
+        <div id="towerBase"></div>
+
+        <div id="message">
+            Press start to play
+        </div>
+    </div>
+
+    <div id="gameButton">
+        <button id="startGame">
+        Start
+        </button>
+        <button id="resetGame">
+        Reset Game
+        </button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
